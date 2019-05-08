@@ -1,4 +1,4 @@
-You will find the link to the video here: https://vimeo.com/user96309864/review/334829413/f40cf702d3
+You will find the link to the video here: https://vimeo.com/334829413
 
 # Introduction
 For this ICP we had to create an assistant with the voice to text feature in android. This ICP was pretty straight forward. Just needed to add a function which handled the response to the speech input.
