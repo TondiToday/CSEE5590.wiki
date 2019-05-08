@@ -1,4 +1,4 @@
-The Video URL can be found in the following location:
+The Video URL can be found in the following location: https://vimeo.com/user96309864/review/334822715/52de610dd3
 
 # Introduction
 A simple android application to help order coffee. The focus of the application are the ORDER and the SUMMARY functions on the home page. To help ORDER your coffee and SUMMARY to view your order summary.
