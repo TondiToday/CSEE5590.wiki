@@ -7,7 +7,7 @@ The UI was simple, did not change the UI given to me for the ICP. Below you will
 [[https://github.com/TondiToday/CSEE5590/blob/master/ICP%2012/UI.PNG]]
 ## Code
 Below you will see the speech Response function, which handles how the application responds to the user
-[[https://github.com/TondiToday/CSEE5590/tree/master/ICP%2012/SpeechResponse.PNG]]
+[[https://github.com/TondiToday/CSEE5590/blob/master/ICP%2012/SpeechResponse.PNG]]
 This is initialized in the functions below
-[[https://github.com/TondiToday/CSEE5590/tree/master/ICP%2012/OnStartup.PNG]]
+[[https://github.com/TondiToday/CSEE5590/blob/master/ICP%2012/OnStartup.PNG]]
 It was a pretty straightforward ICP with only a few lines of code which needed to be appended.
