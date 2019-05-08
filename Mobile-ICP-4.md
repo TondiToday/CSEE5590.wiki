@@ -9,7 +9,7 @@ Below you will see the delete button on both the Employee and the Employer inten
 [[https://github.com/TondiToday/CSEE5590/blob/master/ICP%2011/EmployerHome.PNG]]
 And below you will also find the code for the delete functions in both the Employee and Employer intents
 [[https://github.com/TondiToday/CSEE5590/blob/master/ICP%2011/DeleteFromDB.PNG]]
-[[https://github.com/TondiToday/CSEE5590/blob/master/ICP%2011/SaveFromDB.PNG]]
+[[https://github.com/TondiToday/CSEE5590/blob/master/ICP%2011/SaveToDB.PNG]]
 And below you will find the update Employee function
 [[https://github.com/TondiToday/CSEE5590/blob/master/ICP%2011/EditFromDB.PNG]]
 ## Firebase
