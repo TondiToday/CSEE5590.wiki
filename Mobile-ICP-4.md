@@ -1,4 +1,4 @@
-You will find the video link at the following URL: https://vimeo.com/user96309864/review/334822781/9d94f50750
+You will find the video link at the following URL: https://vimeo.com/334822781
 
 # Introduction
 There are 2 parts to this ICP, part 1 is creating a delete function for Employers and Employees, as well as update function for Employees in the SQL Lite application. Part 2 is to create a Logout function for the Firebase Application
